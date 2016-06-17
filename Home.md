@@ -1,6 +1,6 @@
 Welcome to the Demo-Wiki wiki!
 
+![Home](http://www.footyheadlines.com/2015/10/puma-italy-euro-2016-kit.html)
 
-![](http://www.dotnetcurry.com/visualstudio/1236/customize-dashboard-welcome-page-visual-studio-team-services)
 
 
