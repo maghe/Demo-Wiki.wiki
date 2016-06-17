@@ -1,6 +1,6 @@
 Welcome to the Demo-Wiki wiki!
 
-![Home](http://www.footyheadlines.com/2015/10/puma-italy-euro-2016-kit.html)
+![Home](http://3.bp.blogspot.com/-KWymaEEGJqE/VkB6HpLKN-I/AAAAAAAAt1M/QL7yxAG774Q/s1600/italy-euro-2016-home-kit-1.jpg)
 
 
 
